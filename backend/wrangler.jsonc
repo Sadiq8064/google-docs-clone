@@ -1,0 +1,23 @@
+{
+  // Name of the Cloudflare Worker (this becomes part of the API URL)
+  "name": "minidocs-api",
+
+  // The file that contains all of our API code
+  "main": "src/index.ts",
+
+  "compatibility_date": "2025-11-01",
+
+  // Connecting our D1 (SQL) database to the Worker.
+  // Inside the code we can now use `env.DB` to talk to the database.
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "minidocs-db",
+      "database_id": "421594c6-7303-4de7-a9c3-5610a8c4a05c"
+    }
+  ],
+
+  "observability": {
+    "enabled": true
+  }
+}
